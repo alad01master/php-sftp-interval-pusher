@@ -1,0 +1,1 @@
+RecordID,WPAPPNo,WPSiteNo,WPSiteName,WPEndDt,WPContactPerson,WPContactNo,SignInCDRID,SignInDt,SignOutCDRID,SignOutDt,Status,Comment,WPStartDt,WPType,LogoutExtension,Description,NotificationTimeOut,RecordID,IvrID,StartDt,EndDt,Channel,Anumber,Bnumber,Duration,Language,CallerType,ActivityType,Agent,SInDt,WP_StartDT,WPCloseDt,CurDt,ResignInDt,ANumber,CallerType

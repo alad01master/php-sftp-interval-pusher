@@ -1,0 +1,205 @@
+[2025-08-14 04:56:59] Pushing File Start
+[2025-08-14 04:59:08] Pushing File Start
+[2025-08-14 05:01:30] Pushing File Start
+[2025-08-14 05:01:43] Could Not Connect To Server.
+[2025-08-14 05:05:05] Pushing File Start
+[2025-08-14 05:05:18] Could Not Connect To Server.
+[2025-08-14 05:07:58] Pushing File Start
+[2025-08-14 05:07:59] Failed to push file
+[2025-08-14 05:07:59] Pushing File End
+[2025-08-14 06:22:37] Pushing File Start
+[2025-08-14 06:22:38] FTP connection failed.
+[2025-08-14 06:22:38] Failed to push file
+[2025-08-14 06:22:38] Pushing File End
+[2025-08-14 06:23:49] Pushing File Start
+[2025-08-14 06:23:50] Failed to push file
+[2025-08-14 06:23:50] Pushing File End
+[2025-08-14 06:25:46] Pushing File Start
+[2025-08-14 06:25:48] Failed to push file
+[2025-08-14 06:25:48] Pushing File End
+[2025-08-14 06:27:25] Pushing File Start
+[2025-08-14 06:27:26] Failed to push file
+[2025-08-14 06:27:26] Pushing File End
+[2025-08-14 06:33:48] Pushing File Start
+[2025-08-14 06:33:49] FTP connection failed.
+[2025-08-14 06:33:49] Failed to push file
+[2025-08-14 06:33:50] Pushing File End
+[2025-08-14 06:36:54] Pushing File Start
+[2025-08-14 06:36:55] FTP login failed for user: a4b25a7a3a294f49b59e08d93bc40b3f
+[2025-08-14 06:36:56] Pushing File End
+[2025-08-14 06:45:18] Pushing File Start
+[2025-08-14 06:45:20] Successfully uploaded C:\Users\Tabaroni\Documents\Maxis\Sample01.csv to test
+[2025-08-14 06:45:21] Pushing File End
+[2025-08-14 07:37:41] Pushing File Start
+[2025-08-14 07:37:44] Successfully uploaded C:\Users\Tabaroni\Documents\Maxis\Sample01.csv to test
+[2025-08-14 07:37:44] Pushing File End
+[2025-08-14 07:45:33] Pushing File Start
+[2025-08-14 07:45:36] Successfully uploaded C:\Users\Tabaroni\Documents\Maxis\Sample01.csv to test
+[2025-08-14 07:45:36] Pushing File End
+[2025-08-14 08:04:41] Pushing File Start
+[2025-08-14 08:04:43] Successfully uploaded C:\Users\Tabaroni\Documents\Maxis\Sample01.csv to test
+[2025-08-14 08:04:44] Pushing File End
+[2025-08-14 08:06:05] Pushing File Start
+[2025-08-14 08:06:07] Successfully uploaded C:\Users\Tabaroni\Documents\Maxis\Sample01.csv to test
+[2025-08-14 08:06:08] Pushing File End
+[2025-08-14 08:08:42] Pushing File Start
+[2025-08-14 08:08:44] Successfully uploaded C:\Users\Tabaroni\Documents\Maxis\Sample01.csv to test
+[2025-08-14 08:08:44] Pushing File End
+[2025-08-14 08:15:46] Pushing File Start
+[2025-08-14 08:15:48] Successfully uploaded C:\Users\Tabaroni\Documents\Maxis\Sample01.csv to test
+[2025-08-14 08:15:48] Pushing File End
+[2025-08-15 02:44:25] Pushing File Start
+[2025-08-15 02:44:37] Could not connect to FTP server: 
+[2025-08-15 02:44:38] Pushing File End
+[2025-08-15 02:47:03] Pushing File Start
+[2025-08-15 02:47:04] FTP login failed for user: 65f39d29fff2419085f5597c509c5afa
+[2025-08-15 02:47:04] Pushing File End
+[2025-08-20 02:32:41] CSV Exported: C:\Users\Tabaroni\Documents\Maxis/tempfile/NMCIVR_ONSITE_OFFSITE_20250820_0232.csv
+
+[2025-08-20 02:32:41] Pushing File Start
+[2025-08-20 02:38:05] DB Error: SQLSTATE[08001]: [Microsoft][ODBC Driver 17 for SQL Server]Shared Memory Provider: Timeout error [258]. 
+[2025-08-20 02:41:54] CSV Exported: C:\Users\Tabaroni\Documents\Maxis/tempfile/NMCIVR_ONSITE_OFFSITE_20250820_0241.csv
+
+[2025-08-20 02:41:54] Pushing File Start
+[2025-08-20 02:41:58] Pushing File End
+[2025-08-20 02:49:34] CSV Exported: C:\Users\Tabaroni\Documents\Maxis/tempfile/NMCIVR_ONSITE_OFFSITE_20250820_0249.csv
+
+[2025-08-20 02:49:34] Pushing File Start
+[2025-08-20 02:49:38] Pushing File End
+[2025-08-20 02:53:44] DB Error: SQLSTATE[08001]: [Microsoft][ODBC Driver 17 for SQL Server]Shared Memory Provider: Timeout error [258]. 
+[2025-08-20 03:24:13] DB Error: SQLSTATE[08001]: [Microsoft][ODBC Driver 17 for SQL Server]Shared Memory Provider: Timeout error [258]. 
+[2025-08-20 03:24:13] Filename is empty.
+[2025-08-20 03:24:13] Pushing File Start
+[2025-08-20 03:24:15] Login failed for user 2ab6c67744a74ad896ca175d5df606ea
+[2025-08-20 03:24:30] Pushing File End
+[2025-08-20 03:27:07] CSV Exported: C:\Users\Tabaroni\Documents\Maxis/tempfile/NMCIVR_ONSITE_OFFSITE_20250820_0327.csv
+
+[2025-08-20 03:27:07] Pushing File Start
+[2025-08-20 03:27:11] Pushing File End
+[2025-08-20 03:42:03] CSV Exported: C:\Users\Tabaroni\Documents\Maxis/tempfile/NMCIVR_ONSITE_OFFSITE_20250820_0342.csv
+
+[2025-08-20 03:42:03] 1
+[2025-08-20 03:47:03] CSV Exported: C:\Users\Tabaroni\Documents\Maxis/tempfile/NMCIVR_ONSITE_OFFSITE_20250820_0347.csv
+
+[2025-08-20 03:47:03] 1
+[2025-08-20 03:47:03] Array
+[2025-08-20 03:47:03] Pushing File Start
+[2025-08-20 03:47:07] Pushing File End
+[2025-08-20 07:00:48] DB Error: SQLSTATE[08001]: [Microsoft][ODBC Driver 17 for SQL Server]Shared Memory Provider: Timeout error [258]. 
+[2025-08-20 07:00:48] Filename is empty.
+[2025-08-20 07:00:48] Pushing File Start
+[2025-08-20 07:00:50] Login failed for user 52f9af508f1a42f8bdca30e94952d90e
+[2025-08-20 07:01:06] Pushing File End
+[2025-08-20 07:12:43] Pushing File Start
+[2025-08-20 07:12:45] Login failed for user 52f9af508f1a42f8bdca30e94952d90e
+[2025-08-20 07:12:45] Pushing File End
+[2025-08-20 07:35:28] Pushing File Start
+[2025-08-20 07:35:47] Pushing File End
+[2025-08-22 10:45:34] Pushing File Start
+[2025-08-22 10:45:34] Error: Cannot connect to :. Error 0. Failed to parse address ""
+[2025-08-22 10:45:34] Pushing File End
+[2025-08-22 10:54:42] Pushing File Start
+[2025-08-22 10:54:42] Error: Cannot connect to :. Error 0. Failed to parse address ""
+[2025-08-22 10:54:42] Pushing File End
+[2025-08-22 11:01:16] Pushing File Start
+[2025-08-22 11:01:16] Error: Cannot connect to :. Error 0. Failed to parse address ""
+[2025-08-22 11:01:16] Pushing File End
+[2025-08-22 11:11:08] Pushing File Start
+[2025-08-22 11:11:08] Error: Cannot connect to :. Error 0. Failed to parse address ""
+[2025-08-22 11:11:08] Pushing File End
+[2025-08-22 11:22:07] DB Error: SQLSTATE[08001]: [Microsoft][ODBC Driver 17 for SQL Server]Shared Memory Provider: Timeout error [258]. 
+[2025-08-22 11:22:07] Filename is empty.
+[2025-08-22 11:22:19] Pushing File Start
+[2025-08-22 11:22:19] Error: Cannot connect to :. Error 0. Failed to parse address ""
+[2025-08-22 11:22:19] Pushing File End
+[2025-08-22 11:30:14] Pushing File Start
+[2025-08-22 11:30:14] Error: Cannot connect to :. Error 0. Failed to parse address ""
+[2025-08-22 11:30:14] Pushing File End
+[2025-08-22 11:31:54] DB Error: SQLSTATE[08001]: [Microsoft][ODBC Driver 17 for SQL Server]Shared Memory Provider: Timeout error [258]. 
+[2025-08-22 11:31:54] Filename is empty.
+[2025-08-22 11:31:54] Pushing File Start
+[2025-08-22 11:31:54] Error: Cannot connect to :. Error 0. Failed to parse address ""
+[2025-08-22 11:31:54] Pushing File End
+[2025-08-22 11:36:10] Pushing File Start
+[2025-08-22 11:36:10] Error: Cannot connect to :. Error 0. Failed to parse address ""
+[2025-08-22 11:36:10] Pushing File End
+[2025-08-22 11:39:38] DB Error: SQLSTATE[08001]: [Microsoft][ODBC Driver 17 for SQL Server]Shared Memory Provider: Timeout error [258]. 
+[2025-08-22 11:39:38] Filename is empty.
+[2025-08-22 11:39:44] Pushing File Start
+[2025-08-22 11:39:44] Error: Cannot connect to :. Error 0. Failed to parse address ""
+[2025-08-22 11:39:44] Pushing File End
+[2025-08-22 11:43:24] Pushing File Start
+[2025-08-22 11:43:24] Error: Cannot connect to :. Error 0. Failed to parse address ""
+[2025-08-22 11:43:24] Pushing File End
+[2025-08-22 11:45:13] Pushing File Start
+[2025-08-22 11:45:13] Pushing File End
+[2025-08-22 11:46:13] Pushing File Start
+[2025-08-22 11:46:13] Pushing File End
+[2025-08-22 11:51:17] Pushing File Start
+[2025-08-22 11:51:17] Pushing File End
+[2025-08-22 11:53:25] Pushing File Start
+[2025-08-22 11:53:25] Pushing File End
+[2025-08-22 11:53:31] Pushing File Start
+[2025-08-22 11:53:31] Pushing File End
+[2025-08-22 11:56:14] Pushing File Start
+[2025-08-22 11:56:14] Pushing File End
+[2025-08-22 11:57:32] Pushing File Start
+[2025-08-22 11:57:32] Pushing File End
+[2025-08-22 11:57:53] Pushing File Start
+[2025-08-22 11:57:54] Pushing File End
+[2025-08-22 12:06:23] Pushing File Start
+[2025-08-22 12:06:23] Pushing File End
+[2025-08-22 12:13:41] DB Error: SQLSTATE[08001]: [Microsoft][ODBC Driver 17 for SQL Server]Shared Memory Provider: Timeout error [258]. 
+[2025-08-22 12:13:41] Filename is empty.
+[2025-08-22 12:13:42] Pushing File Start
+[2025-08-22 12:13:42] Pushing File End
+[2025-08-22 12:16:27] Pushing File Start
+[2025-08-22 12:16:27] Pushing File End
+[2025-08-22 12:19:13] DB Error: SQLSTATE[08001]: [Microsoft][ODBC Driver 17 for SQL Server]Shared Memory Provider: Timeout error [258]. 
+[2025-08-22 12:19:13] Filename is empty.
+[2025-08-22 12:19:17] Pushing File Start
+[2025-08-22 12:19:17] Pushing File End
+[2025-08-22 12:21:39] Pushing File Start
+[2025-08-22 12:21:43] Login failed for user dee23dbb4a494ac5a329dfd9fa0bf1d2
+[2025-08-22 12:21:43] Pushing File End
+[2025-08-22 12:23:47] Calculating time of ppush interval.
+
+[2025-08-22 12:23:47] Pushing File Start
+[2025-08-22 12:23:49] Login failed for user dee23dbb4a494ac5a329dfd9fa0bf1d2
+[2025-08-22 12:23:49] Pushing File End
+[2025-08-22 15:16:31] Calculating time of ppush interval.
+
+[2025-08-22 15:16:31] Pushing File Start
+[2025-08-22 15:16:33] Login failed for user c03d284c22df4da08016938b0e98e7eb
+[2025-08-22 15:16:33] Pushing File End
+[2025-08-22 15:41:45] Calculating time of ppush interval.
+
+[2025-08-22 15:41:45] Pushing File Start
+[2025-08-22 15:41:47] Login failed for user c03d284c22df4da08016938b0e98e7eb
+[2025-08-22 15:41:47] Pushing File End
+[2025-08-22 15:45:10] Calculating time of ppush interval.
+
+[2025-08-22 15:45:10] Pushing File Start
+[2025-08-22 15:45:12] Login failed for user c03d284c22df4da08016938b0e98e7eb
+[2025-08-22 15:45:12] Pushing File End
+[2025-08-22 15:46:01] DB Error: SQLSTATE[08001]: [Microsoft][ODBC Driver 17 for SQL Server]Shared Memory Provider: Timeout error [258]. 
+[2025-08-22 15:46:01] Filename is empty.
+[2025-08-22 15:46:01] Calculating time of ppush interval.
+
+[2025-08-22 15:46:01] Skipping, interval not reached.
+
+[2025-08-22 15:58:45] DB Error: SQLSTATE[08001]: [Microsoft][ODBC Driver 17 for SQL Server]Shared Memory Provider: Timeout error [258]. 
+[2025-08-22 15:58:45] Filename is empty.
+[2025-08-22 15:58:52] DB Error: SQLSTATE[08001]: [Microsoft][ODBC Driver 17 for SQL Server]Shared Memory Provider: Timeout error [258]. 
+[2025-08-22 15:58:52] Filename is empty.
+[2025-08-22 15:59:00] Pushing File Start
+[2025-08-22 15:59:03] Login failed for user c03d284c22df4da08016938b0e98e7eb
+[2025-08-22 15:59:07] Pushing File Start
+[2025-08-22 15:59:08] Login failed for user c03d284c22df4da08016938b0e98e7eb
+[2025-08-22 15:59:18] Pushing File End
+[2025-08-22 15:59:23] Pushing File End
+[2025-08-22 16:01:52] Calculating time of ppush interval.
+
+[2025-08-22 16:01:52] Pushing File Start
+[2025-08-22 16:01:54] Login failed for user c03d284c22df4da08016938b0e98e7eb
+[2025-08-22 16:01:55] Pushing File End

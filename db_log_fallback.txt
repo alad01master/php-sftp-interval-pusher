@@ -1,0 +1,31 @@
+2025-08-14 05:07:59 DB ERROR: could not find driver
+2025-08-14 06:22:38 DB ERROR: could not find driver
+2025-08-14 06:23:50 DB ERROR: could not find driver
+2025-08-14 06:25:48 DB ERROR: could not find driver
+2025-08-14 06:27:26 DB ERROR: could not find driver
+2025-08-14 06:33:50 DB ERROR: could not find driver
+2025-08-14 06:36:56 DB ERROR: could not find driver
+2025-08-14 06:45:21 DB ERROR: could not find driver
+2025-08-14 07:37:44 DB ERROR: SQLSTATE[28000]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'test_user'.
+2025-08-14 07:45:36 DB ERROR: SQLSTATE[28000]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'test_user'.
+2025-08-14 08:04:44 DB ERROR: SQLSTATE[42S02]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'FTP_test'.
+2025-08-14 08:06:08 DB ERROR: SQLSTATE[22007]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting date and/or time from character string.
+2025-08-14 08:08:44 DB ERROR: SQLSTATE[22007]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting date and/or time from character string.
+2025-08-15 02:47:04 DB ERROR: SQLSTATE[23000]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Cannot insert duplicate key row in object 'dbo.FTP_Logs' with unique index 'IX_FTP_Logs'. The duplicate key value is (2         ).
+2025-08-20 02:41:58 DB ERROR: SQLSTATE[42000]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]String or binary data would be truncated in table 'FTP_test.dbo.FTP_Logs', column 'csv_filename'. Truncated value: 'C:\Users\Tabaroni\Documents\Maxis/tempfile/NMCIVR_'.
+2025-08-20 02:49:38 DB ERROR: SQLSTATE[42000]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]String or binary data would be truncated in table 'FTP_test.dbo.FTP_Logs', column 'csv_filename'. Truncated value: 'C:\Users\Tabaroni\Documents\Maxis/tempfile/NMCIVR_'.
+2025-08-20 03:24:30 DB ERROR: SQLSTATE[08001]: [Microsoft][ODBC Driver 17 for SQL Server]Shared Memory Provider: Timeout error [258]. 
+2025-08-20 07:01:06 DB ERROR: SQLSTATE[08001]: [Microsoft][ODBC Driver 17 for SQL Server]Shared Memory Provider: Timeout error [258]. 
+2025-08-20 07:35:47 DB ERROR: SQLSTATE[08001]: [Microsoft][ODBC Driver 17 for SQL Server]Shared Memory Provider: Timeout error [258]. 
+2025-08-22 10:45:34 DB ERROR: SQLSTATE[23000]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Cannot insert the value NULL into column 'status', table 'FTP_test.dbo.FTP_Log'; column does not allow nulls. INSERT fails.
+2025-08-22 10:54:42 DB ERROR: SQLSTATE[23000]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Cannot insert the value NULL into column 'status', table 'FTP_test.dbo.FTP_Log'; column does not allow nulls. INSERT fails.
+2025-08-22 11:01:16 DB ERROR: SQLSTATE[23000]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Cannot insert the value NULL into column 'status', table 'FTP_test.dbo.FTP_Log'; column does not allow nulls. INSERT fails.
+2025-08-22 11:11:08 DB ERROR: SQLSTATE[23000]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Cannot insert the value NULL into column 'status', table 'FTP_test.dbo.FTP_Log'; column does not allow nulls. INSERT fails.
+2025-08-22 11:22:19 DB ERROR: SQLSTATE[23000]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Cannot insert the value NULL into column 'status', table 'FTP_test.dbo.FTP_Log'; column does not allow nulls. INSERT fails.
+2025-08-22 11:30:14 DB ERROR: SQLSTATE[23000]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Cannot insert the value NULL into column 'status', table 'FTP_test.dbo.FTP_Log'; column does not allow nulls. INSERT fails.
+2025-08-22 11:31:54 DB ERROR: SQLSTATE[23000]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Cannot insert the value NULL into column 'status', table 'FTP_test.dbo.FTP_Log'; column does not allow nulls. INSERT fails.
+2025-08-22 11:36:10 DB ERROR: SQLSTATE[23000]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Cannot insert the value NULL into column 'status', table 'FTP_test.dbo.FTP_Log'; column does not allow nulls. INSERT fails.
+2025-08-22 11:39:44 DB ERROR: SQLSTATE[23000]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Cannot insert the value NULL into column 'status', table 'FTP_test.dbo.FTP_Log'; column does not allow nulls. INSERT fails.
+2025-08-22 11:43:24 DB ERROR: SQLSTATE[23000]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Cannot insert the value NULL into column 'status', table 'FTP_test.dbo.FTP_Log'; column does not allow nulls. INSERT fails.
+2025-08-22 15:59:07 DB ERROR: SQLSTATE[08001]: [Microsoft][ODBC Driver 17 for SQL Server]Shared Memory Provider: Timeout error [258]. 
+2025-08-22 15:59:23 DB ERROR: SQLSTATE[08001]: [Microsoft][ODBC Driver 17 for SQL Server]Shared Memory Provider: Timeout error [258]. 
